@@ -20,7 +20,8 @@
 - **Docs:** [docs.askzayden.xyz](https://docs.askzayden.xyz/)
 - **API:** `https://api.askzayden.xyz/v1`
 - **MCP server:** `https://mcp.askzayden.xyz`
-- **npm organisation:** [@askzayden](https://www.npmjs.com/org/askzayden), packages publishing soon
+- **npm:** `npm i @askzayden/mcp`
+- **npm organisation:** [@askzayden](https://www.npmjs.com/org/askzayden)
 - **Agent skill:** soon
 
 ---
