@@ -8,6 +8,8 @@ stroke colour set. Banners: rendered by gully-ops `stack/org-profiles/render.mjs
 |---|---|---|
 | `profile/assets/gully-labs-dark.svg` | Desktop/GRAPHICS/Gully Labs branding kit (1)/kit/logo/mark-reversed.svg | `fb8954c41543fc9eeb6e365e693ebe16a5baf57cd216ee692baac32fe0392ff3` |
 | `profile/assets/gully-labs-light.svg` | Desktop/GRAPHICS/Gully Labs branding kit (1)/kit/logo/mark-color.svg | `74eda59d5c4f0e12df9470fa818f549fb8e05c8ac94aca9da8bdbff65ce24cf6` |
+| `profile/assets/social/x-white.png` | git:gully-ops:origin/main:sites/routerhouse/src/marks/social/x-white.png | `e6ded464fddabf4dca2e4249e04558bef8e8681477022520db03259139d52a0e` |
+| `profile/assets/social/x-black.png` | git:gully-ops:origin/main:sites/routerhouse/src/marks/social/x-black.png | `bd95568509bfd8ce86c70cbee7a9b6059ed6833fcc5d02862252816c341ffde1` |
 | `profile/assets/social/telegram.svg` | git:gully-ops:origin/main:sites/routerhouse/src/marks/social/telegram.svg | `85059d5e5bf7bda91ebab30664993c49867a26be6b947834aca16c846581766a` |
 | `profile/assets/social/youtube.png` | git:gully-ops:origin/main:sites/routerhouse/src/marks/social/youtube.png | `8639db0dbaa462e7bc11d7884c3a6cb84275dc988811cd2bfaf5cf2e65bc0fe0` |
 | `profile/assets/social/instagram-white.svg` | git:gully-ops:origin/main:sites/routerhouse/src/marks/social/instagram-white.svg | `3347813e9e8f082cdf48495818bd370ccff94b687efb8aa1c8a7b36cfcfb8291` |
