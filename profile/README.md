@@ -21,6 +21,10 @@
 - **API:** `https://api.askzayden.xyz/v1`
 - **MCP server:** `https://mcp.askzayden.xyz`
 - **npm:** `npm i @askzayden/mcp`
+- **npm:** `npm i @askzayden/sdk`
+- **npm:** `npm i @askzayden/react`
+- **npm:** `npm i @askzayden/widget`
+- **npm:** `npm i @askzayden/chain-kit`
 - **npm organisation:** [@askzayden](https://www.npmjs.com/org/askzayden)
 - **Agent skill:** soon
 

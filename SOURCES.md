@@ -18,6 +18,6 @@ stroke colour set. Banners: rendered by gully-ops `stack/org-profiles/render.mjs
 | `profile/assets/social/medium-white.svg` | git:gully-ops:origin/main:sites/routerhouse/src/marks/social/medium-white.svg | `be5a7219c16ef177d4b1a8154e44063dd22365a3dfee3b34761cc1c371ba8b0d` |
 | `profile/assets/social/medium-black.svg` | git:gully-ops:origin/main:sites/routerhouse/src/marks/social/medium-black.svg | `964298b0a2db6b5479fdbfac12afe9dd2cf4fa645121220ec44e4f4fc038b84a` |
 | `profile/assets/social/tiktok.png` | git:gully-ops:origin/main:sites/routerhouse/src/marks/social/tiktok.png | `a21b43e31bb9def6d01c8c433a577353ae3efc8003a6257e8f3db3fd2dc94e61` |
-| banner and avatar art (lockup-dark.svg) | gully-protocol/design/zayden-a-2026-12-17/kit/logo/zayden-lockup-horizontal-on-dark.svg | `4ecb8d27e3159d50233f13e6347d698529cc2aeb0194cb33b1137bf12a4af363` |
-| banner and avatar art (lockup-light.svg) | gully-protocol/design/zayden-a-2026-12-17/kit/logo/zayden-lockup-horizontal-on-light.svg | `9e44b5679767be1fd908b41af48bf98f01f603421781a714ad06d96c4f88fb85` |
-| banner and avatar art (avatar-src.png) | gully-protocol/design/zayden-a-2026-12-17/kit/social/github-avatar-500.png | `ee559bf3a16c59e01122bcbc93f8e1570ed7259e479e597bdbdad619b8d2689b` |
+| banner and avatar art (lockup-dark.svg) | gully-protocol/design/zayden-kit/logo/zayden-lockup-horizontal-on-dark.svg | `0ed6754a19d0bcb735a6ea0e477fbd5e4bc1b9c774c3dfbf6cd50c7d1e3456f8` |
+| banner and avatar art (lockup-light.svg) | gully-protocol/design/zayden-kit/logo/zayden-lockup-horizontal-on-light.svg | `7655850bd6a1d4bb718ce222333b5082dcd1bdfb0f77c5e05127132037d59083` |
+| banner and avatar art (avatar-src.png) | gully-protocol/design/zayden-kit/profile-picture/github/zayden-github-400x400-approved.png | `305ddd63f623e246072e1d83b30da0a8d12c65baf552960f42a6da02bdea165c` |
